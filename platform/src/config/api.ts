@@ -4,7 +4,7 @@
 // 3. Same host port 8000 when running locally over HTTP (localhost, 127.0.0.1, or LAN IP).
 // 4. Fallback to active Cloudflare tunnel URL on HTTPS public domains.
 
-const CLOUDFLARE_TUNNEL_URL = 'https://racing-pepper-journey-adrian.trycloudflare.com';
+const CLOUDFLARE_TUNNEL_URL = 'https://desktop-cotton-null-coated.trycloudflare.com';
 
 function resolveApiBaseUrl(): string {
   if (typeof window !== 'undefined') {
