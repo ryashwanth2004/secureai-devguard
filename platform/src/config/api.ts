@@ -4,7 +4,7 @@
 // 3. Fallback to active Cloudflare tunnel URL on public domains (e.g. Vercel, mobile devices).
 // 4. Default to http://localhost:8000 on local development.
 
-const CLOUDFLARE_TUNNEL_URL = 'https://learning-reasonable-estimates-notes.trycloudflare.com';
+const CLOUDFLARE_TUNNEL_URL = 'https://dealing-orleans-mailman-guru.trycloudflare.com';
 
 function resolveApiBaseUrl(): string {
   if (typeof window !== 'undefined') {
